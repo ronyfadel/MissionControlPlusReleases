@@ -3,19 +3,18 @@
     <channel>
         <title>Mission Control Plus</title>
         <item>
-            <title>1.32</title>
+            <title>1.33</title>
             <description><![CDATA[
-                <h2>Mission Control Plus v1.32</h2>
+                <h2>Mission Control Plus v1.33</h2>
                 <ul>
-                    <li>Fixed: closing a window with a middle click in Mission Control left the middle mouse button stuck, so drag and drop stopped working until the next middle click</li>
-                    <li>Fixed: app icons under windows no longer show over the enlarged window when you press the space bar</li>
-                    <li>Fixed: app icons under windows could stay on the desktop after leaving Mission Control</li>
+                    <li>Setting up Mission Control Plus on macOS 27.3 is now guided step by step. macOS 27.3 replaced the Accessibility permission with "System &amp; App Protection Override", and it was hard to tell what to click</li>
+                    <li>Fixed: on macOS 27.3, Mission Control Plus could be missing from the list of apps to allow in System Settings</li>
                 </ul>
             ]]>
             </description>
-            <pubDate>Tue, 15 Dec 2026 13:30:00 +0000</pubDate>
+            <pubDate>Thu, 24 Dec 2026 11:09:37 +0000</pubDate>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ronyfadel/MissionControlPlusReleases/releases/download/v1.32/Mission.Control.Plus.tgz" sparkle:version="1.32" sparkle:shortVersionString="1.32" length="2068369" type="application/octet-stream"/>
+            <enclosure url="https://github.com/ronyfadel/MissionControlPlusReleases/releases/download/v1.33/Mission.Control.Plus.tgz" sparkle:version="1.33" sparkle:shortVersionString="1.33" length="2091286" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
